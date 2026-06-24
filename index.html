@@ -1,0 +1,1056 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Haoran Zhang | Political Economy Profile</title>
+    <meta
+      name="description"
+      content="Haoran (Robin) Zhang's online profile: political economy, political science, policy research, data analysis, and campus leadership."
+    />
+    <meta property="og:title" content="Haoran Zhang | Political Economy Profile" />
+    <meta
+      property="og:description"
+      content="DKU and Duke dual-degree undergraduate focused on political economy, political science, policy research, and data analysis."
+    />
+    <meta property="og:type" content="website" />
+    <script>
+      document.documentElement.classList.add("js");
+    </script>
+    <style>
+      :root {
+        --canvas: #f3f4f6;
+        --surface: #ffffff;
+        --surface-soft: #f8fafc;
+        --ink: #121826;
+        --muted: #5d6677;
+        --quiet: #7a8494;
+        --line: #dde3ea;
+        --blue: #0a66c2;
+        --blue-deep: #084c91;
+        --blue-soft: #e8f3ff;
+        --teal: #0f766e;
+        --amber: #a16207;
+        --shadow: 0 18px 50px rgba(15, 23, 42, 0.1);
+        --shadow-hover: 0 24px 70px rgba(15, 23, 42, 0.14);
+        --radius: 12px;
+        color-scheme: light;
+        font-family:
+          Inter, ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont,
+          "Segoe UI", "PingFang SC", "Microsoft YaHei", sans-serif;
+      }
+
+      * {
+        box-sizing: border-box;
+      }
+
+      html {
+        scroll-behavior: smooth;
+      }
+
+      body {
+        margin: 0;
+        background:
+          linear-gradient(180deg, rgba(10, 102, 194, 0.08), transparent 360px),
+          var(--canvas);
+        color: var(--ink);
+        letter-spacing: 0;
+      }
+
+      a {
+        color: inherit;
+        text-decoration: none;
+      }
+
+      button {
+        font: inherit;
+      }
+
+      .progress {
+        position: fixed;
+        top: 0;
+        left: 0;
+        z-index: 80;
+        width: 0;
+        height: 3px;
+        background: linear-gradient(90deg, var(--blue), var(--teal));
+        box-shadow: 0 0 18px rgba(10, 102, 194, 0.38);
+      }
+
+      .page {
+        width: min(1180px, calc(100% - 40px));
+        margin: 0 auto;
+      }
+
+      .site-header {
+        position: sticky;
+        top: 0;
+        z-index: 60;
+        border-bottom: 1px solid rgba(15, 23, 42, 0.08);
+        background: rgba(255, 255, 255, 0.86);
+        backdrop-filter: blur(18px);
+      }
+
+      .nav {
+        display: flex;
+        min-height: 68px;
+        align-items: center;
+        justify-content: space-between;
+        gap: 22px;
+      }
+
+      .brand {
+        display: flex;
+        align-items: center;
+        gap: 12px;
+        font-size: 16px;
+        font-weight: 800;
+      }
+
+      .brand-mark {
+        display: grid;
+        width: 38px;
+        height: 38px;
+        place-items: center;
+        border-radius: 9px;
+        background: linear-gradient(135deg, var(--blue), var(--blue-deep));
+        color: #fff;
+        box-shadow: 0 12px 24px rgba(10, 102, 194, 0.22);
+      }
+
+      .nav-links {
+        display: flex;
+        align-items: center;
+        gap: 5px;
+        color: var(--muted);
+        font-size: 14px;
+        font-weight: 720;
+      }
+
+      .nav-links a {
+        border-radius: 999px;
+        padding: 10px 13px;
+        transition:
+          background-color 180ms ease,
+          color 180ms ease;
+      }
+
+      .nav-links a:hover {
+        background: var(--blue-soft);
+        color: var(--blue);
+      }
+
+      .button {
+        display: inline-flex;
+        min-height: 42px;
+        align-items: center;
+        justify-content: center;
+        gap: 8px;
+        border: 1px solid transparent;
+        border-radius: 999px;
+        padding: 0 18px;
+        cursor: pointer;
+        font-size: 14px;
+        font-weight: 800;
+        line-height: 1;
+        transition:
+          transform 180ms ease,
+          box-shadow 180ms ease,
+          border-color 180ms ease,
+          background-color 180ms ease;
+      }
+
+      .button:hover {
+        transform: translateY(-1px);
+      }
+
+      .button.primary {
+        background: var(--blue);
+        color: #fff;
+        box-shadow: 0 14px 30px rgba(10, 102, 194, 0.24);
+      }
+
+      .button.secondary {
+        border-color: rgba(10, 102, 194, 0.2);
+        background: #fff;
+        color: var(--blue);
+      }
+
+      .hero-wrap {
+        padding: 30px 0 26px;
+      }
+
+      .profile-card {
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        border-radius: 18px;
+        background: var(--surface);
+        box-shadow: var(--shadow);
+        animation: profileFloat 640ms cubic-bezier(0.16, 1, 0.3, 1) both;
+      }
+
+      .cover {
+        position: relative;
+        min-height: 184px;
+        overflow: hidden;
+        background:
+          radial-gradient(circle at 82% 20%, rgba(255, 255, 255, 0.26), transparent 25%),
+          linear-gradient(115deg, #06437c 0%, #0a66c2 48%, #0f766e 100%);
+      }
+
+      .cover::after {
+        position: absolute;
+        inset: 0;
+        background:
+          linear-gradient(120deg, transparent 0%, rgba(255, 255, 255, 0.2) 42%, transparent 58%),
+          repeating-linear-gradient(
+            90deg,
+            rgba(255, 255, 255, 0.1) 0,
+            rgba(255, 255, 255, 0.1) 1px,
+            transparent 1px,
+            transparent 52px
+          );
+        animation: coverSweep 8s ease-in-out infinite;
+        content: "";
+        opacity: 0.4;
+      }
+
+      .profile-body {
+        display: grid;
+        grid-template-columns: minmax(0, 1fr) 330px;
+        gap: 32px;
+        padding: 0 32px 32px;
+      }
+
+      .portrait-shell {
+        position: relative;
+        width: 168px;
+        height: 168px;
+        margin-top: -84px;
+        border: 5px solid #fff;
+        border-radius: 50%;
+        background: #eef2f7;
+        box-shadow: 0 16px 34px rgba(15, 23, 42, 0.18);
+      }
+
+      .portrait-shell img {
+        display: block;
+        width: 100%;
+        height: 100%;
+        border-radius: 50%;
+        object-fit: cover;
+        object-position: 50% 45%;
+      }
+
+      .status-dot {
+        position: absolute;
+        right: 14px;
+        bottom: 12px;
+        width: 20px;
+        height: 20px;
+        border: 4px solid #fff;
+        border-radius: 50%;
+        background: #22c55e;
+      }
+
+      h1 {
+        margin: 18px 0 8px;
+        font-size: clamp(38px, 5vw, 58px);
+        font-weight: 860;
+        line-height: 1.02;
+        letter-spacing: 0;
+      }
+
+      .headline {
+        max-width: 760px;
+        margin: 0;
+        color: #253044;
+        font-size: clamp(18px, 2vw, 22px);
+        font-weight: 720;
+        line-height: 1.48;
+      }
+
+      .subline {
+        margin: 10px 0 0;
+        color: var(--muted);
+        font-size: 15px;
+        font-weight: 620;
+        line-height: 1.55;
+      }
+
+      .profile-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+        margin-top: 22px;
+      }
+
+      .snapshot {
+        align-self: start;
+        margin-top: 30px;
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        border-radius: var(--radius);
+        background: var(--surface-soft);
+        padding: 18px;
+      }
+
+      .snapshot h2 {
+        margin: 0 0 14px;
+        color: var(--quiet);
+        font-size: 15px;
+        letter-spacing: 0.08em;
+        text-transform: uppercase;
+      }
+
+      .snapshot-list {
+        display: grid;
+        gap: 12px;
+      }
+
+      .snapshot-row {
+        display: grid;
+        grid-template-columns: 34px minmax(0, 1fr);
+        gap: 10px;
+        align-items: center;
+      }
+
+      .icon {
+        display: grid;
+        width: 34px;
+        height: 34px;
+        place-items: center;
+        border-radius: 9px;
+        background: #fff;
+        color: var(--blue);
+        box-shadow: inset 0 0 0 1px rgba(10, 102, 194, 0.12);
+      }
+
+      .snapshot-row strong {
+        display: block;
+        font-size: 14px;
+      }
+
+      .snapshot-row span span {
+        display: block;
+        margin-top: 2px;
+        color: var(--muted);
+        font-size: 13px;
+        line-height: 1.4;
+      }
+
+      .stats {
+        display: grid;
+        grid-template-columns: repeat(4, minmax(0, 1fr));
+        gap: 12px;
+        margin-top: 28px;
+      }
+
+      .stat,
+      .section-card,
+      .timeline-item,
+      .mini-card {
+        transition:
+          transform 180ms ease,
+          box-shadow 180ms ease,
+          border-color 180ms ease;
+      }
+
+      .stat {
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        border-radius: var(--radius);
+        background: #fff;
+        padding: 16px;
+      }
+
+      .stat:hover,
+      .section-card:hover,
+      .timeline-item:hover,
+      .mini-card:hover {
+        border-color: rgba(10, 102, 194, 0.24);
+        box-shadow: var(--shadow-hover);
+        transform: translateY(-2px);
+      }
+
+      .stat strong {
+        display: block;
+        color: var(--blue);
+        font-size: 28px;
+        line-height: 1;
+      }
+
+      .stat span {
+        display: block;
+        margin-top: 8px;
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 680;
+        line-height: 1.45;
+      }
+
+      .layout {
+        display: grid;
+        grid-template-columns: minmax(0, 0.7fr) minmax(0, 1.3fr);
+        gap: 18px;
+        padding: 0 0 72px;
+      }
+
+      .rail,
+      .content {
+        display: grid;
+        align-content: start;
+        gap: 18px;
+      }
+
+      .section-card {
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        border-radius: var(--radius);
+        background: var(--surface);
+        padding: 24px;
+        box-shadow: 0 12px 36px rgba(15, 23, 42, 0.05);
+      }
+
+      .section-title {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 12px;
+        margin-bottom: 18px;
+      }
+
+      .section-title h2 {
+        margin: 0;
+        font-size: 24px;
+        line-height: 1.15;
+      }
+
+      .section-title span {
+        color: var(--quiet);
+        font-size: 13px;
+        font-weight: 760;
+      }
+
+      .about-text {
+        margin: 0;
+        color: #344055;
+        font-size: 16px;
+        line-height: 1.78;
+      }
+
+      .chip-row {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        margin-top: 18px;
+      }
+
+      .chip {
+        border: 1px solid rgba(10, 102, 194, 0.16);
+        border-radius: 999px;
+        background: var(--blue-soft);
+        color: var(--blue-deep);
+        padding: 8px 11px;
+        font-size: 13px;
+        font-weight: 760;
+      }
+
+      .chip.teal {
+        border-color: rgba(15, 118, 110, 0.16);
+        background: #e6f5f3;
+        color: var(--teal);
+      }
+
+      .timeline {
+        position: relative;
+        display: grid;
+        gap: 14px;
+      }
+
+      .timeline::before {
+        position: absolute;
+        top: 6px;
+        bottom: 6px;
+        left: 15px;
+        width: 2px;
+        background: linear-gradient(var(--blue), rgba(10, 102, 194, 0.08));
+        content: "";
+      }
+
+      .timeline-item {
+        position: relative;
+        display: grid;
+        grid-template-columns: 168px minmax(0, 1fr);
+        gap: 18px;
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        border-radius: var(--radius);
+        background: #fff;
+        padding: 18px 18px 18px 46px;
+      }
+
+      .timeline-item::before {
+        position: absolute;
+        top: 24px;
+        left: 9px;
+        width: 14px;
+        height: 14px;
+        border: 3px solid #fff;
+        border-radius: 50%;
+        background: var(--blue);
+        box-shadow: 0 0 0 3px var(--blue-soft);
+        content: "";
+      }
+
+      .meta {
+        color: var(--muted);
+        font-size: 13px;
+        font-weight: 700;
+        line-height: 1.55;
+      }
+
+      .meta strong {
+        display: block;
+        color: var(--ink);
+        font-size: 15px;
+      }
+
+      .item-body h3 {
+        margin: 0 0 8px;
+        font-size: 19px;
+        line-height: 1.3;
+      }
+
+      .item-body p {
+        margin: 0 0 10px;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.68;
+      }
+
+      .item-body ul {
+        display: grid;
+        gap: 8px;
+        margin: 0;
+        padding: 0;
+        list-style: none;
+      }
+
+      .item-body li {
+        position: relative;
+        padding-left: 16px;
+        color: #334155;
+        font-size: 14px;
+        line-height: 1.68;
+      }
+
+      .item-body li::before {
+        position: absolute;
+        top: 0.72em;
+        left: 0;
+        width: 6px;
+        height: 6px;
+        border-radius: 50%;
+        background: var(--amber);
+        content: "";
+      }
+
+      .mini-grid {
+        display: grid;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+      }
+
+      .mini-card {
+        border: 1px solid rgba(15, 23, 42, 0.08);
+        border-radius: var(--radius);
+        background: #fff;
+        padding: 16px;
+      }
+
+      .mini-card h3 {
+        margin: 0 0 8px;
+        font-size: 16px;
+      }
+
+      .mini-card p {
+        margin: 0;
+        color: var(--muted);
+        font-size: 14px;
+        line-height: 1.65;
+      }
+
+      .footer {
+        border-top: 1px solid var(--line);
+        background: #fff;
+        padding: 34px 0;
+      }
+
+      .footer-inner {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 18px;
+        color: var(--muted);
+        font-size: 14px;
+      }
+
+      .footer strong {
+        color: var(--ink);
+      }
+
+      .reveal {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      .js .reveal {
+        opacity: 0;
+        transform: translateY(16px);
+        transition:
+          opacity 520ms ease,
+          transform 520ms cubic-bezier(0.16, 1, 0.3, 1);
+      }
+
+      .js .reveal.is-visible {
+        opacity: 1;
+        transform: translateY(0);
+      }
+
+      @keyframes profileFloat {
+        from {
+          transform: translateY(18px);
+        }
+        to {
+          transform: translateY(0);
+        }
+      }
+
+      @keyframes coverSweep {
+        0%,
+        100% {
+          transform: translateX(-18%);
+        }
+        50% {
+          transform: translateX(18%);
+        }
+      }
+
+      @media (max-width: 980px) {
+        .nav {
+          padding: 13px 0;
+        }
+
+        .nav-links {
+          display: none;
+        }
+
+        .profile-body,
+        .layout {
+          grid-template-columns: 1fr;
+        }
+
+        .snapshot {
+          margin-top: 0;
+        }
+
+        .stats {
+          grid-template-columns: repeat(2, minmax(0, 1fr));
+        }
+      }
+
+      @media (max-width: 640px) {
+        .page {
+          width: min(100% - 28px, 1180px);
+        }
+
+        .cover {
+          min-height: 132px;
+        }
+
+        .profile-body {
+          padding: 0 18px 24px;
+        }
+
+        .portrait-shell {
+          width: 132px;
+          height: 132px;
+          margin-top: -66px;
+        }
+
+        h1 {
+          font-size: 38px;
+        }
+
+        .headline {
+          font-size: 17px;
+        }
+
+        .profile-actions .button {
+          width: 100%;
+        }
+
+        .stats,
+        .mini-grid {
+          grid-template-columns: 1fr;
+        }
+
+        .section-card {
+          padding: 18px;
+        }
+
+        .timeline::before,
+        .timeline-item::before {
+          display: none;
+        }
+
+        .timeline-item {
+          grid-template-columns: 1fr;
+          padding: 18px;
+        }
+
+        .footer-inner {
+          align-items: flex-start;
+          flex-direction: column;
+        }
+      }
+
+      @media (prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+          animation-duration: 0.01ms !important;
+          animation-iteration-count: 1 !important;
+          scroll-behavior: auto !important;
+          transition-duration: 0.01ms !important;
+        }
+      }
+
+      @media print {
+        .site-header,
+        .progress,
+        .profile-actions,
+        .cover::after {
+          display: none;
+        }
+
+        body {
+          background: #fff;
+        }
+
+        .profile-card,
+        .section-card,
+        .timeline-item,
+        .mini-card {
+          box-shadow: none;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <div class="progress" aria-hidden="true"></div>
+    <header class="site-header">
+      <nav class="page nav" aria-label="Primary navigation">
+        <a class="brand" href="#">
+          <span class="brand-mark">HZ</span>
+          <span>Haoran Zhang</span>
+        </a>
+        <div class="nav-links">
+          <a href="#about">About</a>
+          <a href="#experience">Experience</a>
+          <a href="#research">Research</a>
+          <a href="#leadership">Leadership</a>
+          <a href="#education">Education</a>
+          <a href="#skills">Skills</a>
+        </div>
+      </nav>
+    </header>
+
+    <main>
+      <section class="page hero-wrap" id="top">
+        <article class="profile-card">
+          <div class="cover" aria-hidden="true"></div>
+          <div class="profile-body">
+            <div>
+              <div class="portrait-shell">
+                <img src="assets/haoran-zhang-portrait.jpg" alt="Portrait of Haoran Zhang" />
+                <span class="status-dot" aria-hidden="true"></span>
+              </div>
+              <h1>Haoran (Robin) Zhang</h1>
+              <p class="headline">
+                Political economy and political science undergraduate focused on policy research,
+                data analysis, comparative political institutions, and campus governance.
+              </p>
+              <p class="subline">
+                Duke Kunshan University & Duke University Dual Degree · Class of 2027 · GPA 3.78 ·
+                Email: hz311@duke.edu
+              </p>
+              <div class="profile-actions">
+                <a class="button primary" href="mailto:hz311@duke.edu">Contact by Email</a>
+                <button class="button secondary" type="button" onclick="window.print()">Print Profile</button>
+              </div>
+            </div>
+
+            <aside class="snapshot" aria-label="Profile snapshot">
+              <h2>Profile Snapshot</h2>
+              <div class="snapshot-list">
+                <div class="snapshot-row">
+                  <span class="icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                      <path d="M4 19V8.5L12 4l8 4.5V19" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M8 19v-7h8v7" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span><strong>Education</strong><span>DKU & Duke dual degree · Political Economy</span></span>
+                </div>
+                <div class="snapshot-row">
+                  <span class="icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                      <path d="M4 17l5-5 4 4 7-8" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                      <path d="M14 8h6v6" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span><strong>Research Areas</strong><span>U.S. politics · China policy · comparative politics</span></span>
+                </div>
+                <div class="snapshot-row">
+                  <span class="icon" aria-hidden="true">
+                    <svg width="18" height="18" viewBox="0 0 24 24" fill="none">
+                      <path d="M8 7h8M8 12h8M8 17h5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+                      <path d="M5 3h14a1 1 0 0 1 1 1v16l-3-2-3 2-3-2-3 2-3-2-3 2V4a1 1 0 0 1 1-1Z" stroke="currentColor" stroke-width="2" stroke-linejoin="round" />
+                    </svg>
+                  </span>
+                  <span><strong>Methods</strong><span>R · Python · econometrics · spatial RDD</span></span>
+                </div>
+              </div>
+            </aside>
+          </div>
+        </article>
+
+        <div class="stats" aria-label="Profile highlights">
+          <div class="stat reveal"><strong>3.78</strong><span>GPA with multiple Dean's List honors</span></div>
+          <div class="stat reveal"><strong>255K+</strong><span>RMB in scholarships and research grants</span></div>
+          <div class="stat reveal"><strong>10+</strong><span>published analytical reports supported at The Paper</span></div>
+          <div class="stat reveal"><strong>150</strong><span>DKU students mobilized for national outreach</span></div>
+        </div>
+      </section>
+
+      <div class="page layout">
+        <aside class="rail">
+          <section class="section-card reveal" id="about">
+            <div class="section-title">
+              <h2>About</h2>
+              <span>Summary</span>
+            </div>
+            <p class="about-text">
+              Haoran Zhang works across policy research, quantitative political science, public-facing
+              data analysis, and university governance. His experience connects U.S. politics and
+              U.S.-China relations monitoring, Chinese fiscal and technology policy reporting, and
+              comparative research on industrial policy and electoral behavior.
+            </p>
+            <div class="chip-row">
+              <span class="chip">Political Economy</span>
+              <span class="chip">Policy Research</span>
+              <span class="chip teal">Data Analysis</span>
+              <span class="chip teal">Comparative Politics</span>
+            </div>
+          </section>
+
+          <section class="section-card reveal" id="education">
+            <div class="section-title">
+              <h2>Education</h2>
+              <span>Dual degree</span>
+            </div>
+            <div class="mini-grid">
+              <article class="mini-card">
+                <h3>Duke Kunshan University</h3>
+                <p>Bachelor of Law in Political Economy, Political Science track · Kunshan · Class of 2027.</p>
+              </article>
+              <article class="mini-card">
+                <h3>Duke University</h3>
+                <p>Bachelor of Arts in Interdisciplinary Studies, Political Economy and Political Science · Durham.</p>
+              </article>
+              <article class="mini-card">
+                <h3>Academic Recognition</h3>
+                <p>Dean's List: Spring 2024, Spring 2025 with Distinction, Fall 2025.</p>
+              </article>
+              <article class="mini-card">
+                <h3>Selected Coursework</h3>
+                <p>International Political Economy, Statistics, Econometrics.</p>
+              </article>
+            </div>
+          </section>
+
+          <section class="section-card reveal" id="skills">
+            <div class="section-title">
+              <h2>Skills</h2>
+              <span>Toolbox</span>
+            </div>
+            <div class="mini-grid">
+              <article class="mini-card">
+                <h3>Analysis</h3>
+                <p>R, Python, econometrics, data visualization, database construction, geospatial data preparation.</p>
+              </article>
+              <article class="mini-card">
+                <h3>Writing & Research</h3>
+                <p>Policy briefs, archival research, case studies, analytical reports, public-facing research writing.</p>
+              </article>
+              <article class="mini-card">
+                <h3>Tools</h3>
+                <p>Codex, VS Code, Microsoft Office, structured research workflows.</p>
+              </article>
+              <article class="mini-card">
+                <h3>Languages & Interests</h3>
+                <p>English fluent, IELTS 7.0 · Mandarin native · running, swimming, badminton.</p>
+              </article>
+            </div>
+          </section>
+        </aside>
+
+        <div class="content">
+          <section class="section-card reveal" id="experience">
+            <div class="section-title">
+              <h2>Professional Experience</h2>
+              <span>Policy, media, data</span>
+            </div>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="meta"><strong>Shanghai Institute of American Study</strong>Research Assistant<br />May 2024 - May 2025 · Shanghai</div>
+                <div class="item-body">
+                  <h3>U.S. Politics and U.S.-China Relations Research</h3>
+                  <ul>
+                    <li>Authored analytical articles on U.S. domestic political developments for internal and public institute outlets.</li>
+                    <li>Monitored U.S. domestic and foreign policy trends and U.S.-China relations, supporting internal policy briefs and research reports.</li>
+                    <li>Conducted archival research, data compilation, and profile development for newly elected Senators and Representatives of the 119th U.S. Congress.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="meta"><strong>The Paper News</strong>Data Analysis Intern<br />Feb 2025 - Jun 2025 · Shanghai</div>
+                <div class="item-body">
+                  <h3>Urban Fiscal Observation and Policy Reporting</h3>
+                  <ul>
+                    <li>Collected data and drafted policy analysis for long-form reports on fiscal and taxation policy, technology incubators, and consumer trends.</li>
+                    <li>Contributed to more than ten published analytical reports and independently produced R-based analysis and visualization for the Urban Fiscal Observation series.</li>
+                    <li>Participated in field interviews with dozens of technology incubators for Shanghai municipal policy research projects.</li>
+                    <li>Assisted in drafting internal policy briefs on consumer trends submitted to the Shanghai Development and Reform Commission.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="section-card reveal" id="research">
+            <div class="section-title">
+              <h2>Research Experience</h2>
+              <span>Political science pipeline</span>
+            </div>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="meta"><strong>Prof. Paula Ganga, DKU</strong>Research Assistant<br />Aug 2024 - May 2026 · Kunshan</div>
+                <div class="item-body">
+                  <h3>Quantum Technology Industrial Policy</h3>
+                  <ul>
+                    <li>Co-authored and secured funding for a sub-project on the transformation of China's quantum technology investment strategy.</li>
+                    <li>Project accepted by the Midwest Political Science Association Annual Conference 2026, with presentation as an undergraduate delegate.</li>
+                    <li>Supported project management for a cross-national comparative study, including database construction, verification, and quality control.</li>
+                    <li>Developed in-depth case studies to support future web-based database publication and long-term reuse.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="meta"><strong>Prof. Jason Todd, DKU</strong>Research Assistant<br />May 2026 - Present · Kunshan</div>
+                <div class="item-body">
+                  <h3>Post-Communist Legacies and Far-Right Electoral Support</h3>
+                  <ul>
+                    <li>Initiated and supported a comparative political science project on how transition legacies shape far-right electoral support in Poland.</li>
+                    <li>Responsible for database construction, mechanism refinement, and interpretation of subnational electoral patterns.</li>
+                    <li>Assisted in developing a Spatial Regression Discontinuity Design framework and compiling geo-referenced electoral, historical, and socio-economic data.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </section>
+
+          <section class="section-card reveal" id="leadership">
+            <div class="section-title">
+              <h2>Leadership & Service</h2>
+              <span>Campus governance</span>
+            </div>
+            <div class="timeline">
+              <article class="timeline-item">
+                <div class="meta"><strong>DKU Office of Student Experience</strong>Orientation Leader Captain<br />May 2024 - Aug 2024 · Kunshan</div>
+                <div class="item-body">
+                  <h3>Orientation Programming</h3>
+                  <ul>
+                    <li>Led orientation-week programming, supervised 30+ Orientation Leaders, and organized activities for approximately 500 incoming students.</li>
+                    <li>Facilitated more than ten small-group sessions and ice-breaking activities.</li>
+                    <li>Supported registration, health examinations, residence permit applications, and ongoing incoming-student support.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="meta"><strong>China Enrollment Management, DKU</strong>President, Student Ambassador Committee<br />Oct 2024 - Feb 2025 · Kunshan</div>
+                <div class="item-body">
+                  <h3>National Admissions Outreach</h3>
+                  <ul>
+                    <li>Led national recruitment outreach initiatives across 14 provinces, mobilizing roughly 150 DKU students for high-school outreach and admissions promotion.</li>
+                    <li>Supported on-site undergraduate admissions events, information sessions, campus tours, and applicant engagement activities.</li>
+                    <li>Assisted admissions office dissemination of student employment and engagement opportunities.</li>
+                  </ul>
+                </div>
+              </article>
+
+              <article class="timeline-item">
+                <div class="meta"><strong>Student Leaders Board, DKU</strong>Vice Chair, University and External Affairs Committee<br />Jan 2025 - Dec 2025 · Kunshan</div>
+                <div class="item-body">
+                  <h3>Institutional Engagement and External Affairs</h3>
+                  <ul>
+                    <li>Assisted and led major institutional engagements including Duke Board of Trustees Asia visits, investor receptions, and university exchanges.</li>
+                    <li>Supported the First Sino-Foreign Joint-Venture Universities Model United Nations Conference.</li>
+                    <li>Led committee members in drafting proposals on campus governance and external relations and oversaw proposal refinement and implementation.</li>
+                  </ul>
+                </div>
+              </article>
+            </div>
+          </section>
+        </div>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <div class="page footer-inner">
+        <p><strong>Haoran Zhang</strong> · Duke Kunshan University & Duke University</p>
+        <a class="button secondary" href="mailto:hz311@duke.edu">hz311@duke.edu</a>
+      </div>
+    </footer>
+
+    <script>
+      const progress = document.querySelector(".progress");
+      const revealItems = document.querySelectorAll(".reveal");
+
+      function updateProgress() {
+        const max = document.documentElement.scrollHeight - window.innerHeight;
+        const ratio = max > 0 ? window.scrollY / max : 0;
+        progress.style.width = `${Math.min(100, Math.max(0, ratio * 100))}%`;
+      }
+
+      const observer = new IntersectionObserver(
+        (entries) => {
+          entries.forEach((entry) => {
+            if (entry.isIntersecting) entry.target.classList.add("is-visible");
+          });
+        },
+        { threshold: 0.12 }
+      );
+
+      revealItems.forEach((item, index) => {
+        item.style.transitionDelay = `${Math.min(index * 45, 260)}ms`;
+        observer.observe(item);
+      });
+
+      updateProgress();
+      window.addEventListener("scroll", updateProgress, { passive: true });
+    </script>
+  </body>
+</html>
